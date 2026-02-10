@@ -1,0 +1,48 @@
+<launch>
+  <!-- rosbridge (WebSocket) -->
+  <arg name="bridge_port" default="9090"/>
+  <include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch">
+    <arg name="port" value="$(arg bridge_port)"/>
+  </include>
+
+  <!-- 受信→MoveIt実行ノード -->
+  <node pkg="torobo_demo" type="arm_moveit_remote.py" name="toroboarm_moveit_remote" ns="torobo" output="screen">
+    <!-- topic名・MoveItグループ名 -->
+    <param name="cmd_topic" value="/torobo/delta_cmd"/>
+    <param name="group_name" value="arm"/>
+
+    <!-- ゲイン -->
+    <param name="k_trans" value="1.0"/>
+    <param name="k_rot"   value="1.0"/>
+
+    <!-- ステップ上限 -->
+    <param name="max_dx" value="0.10"/>
+    <param name="max_dy" value="0.10"/>
+    <param name="max_dz" value="0.10"/>
+    <param name="max_droll"  value="0.5"/>
+    <param name="max_dpitch" value="0.5"/>
+    <param name="max_dyaw"   value="0.5"/>
+
+    <!-- デッドバンド -->
+    <param name="deadband_trans" value="0.00001"/>
+    <param name="deadband_rot"   value="0.0001"/>
+
+    <!-- デッドマン・プラン設定 -->
+    <param name="deadman_timeout" value="6000.0"/>
+    <param name="planning_time" value="5.0"/>
+    <param name="planning_attempts" value="20"/>
+    <param name="retry_times" value="200"/>
+    <param name="retry_shrink" value="0.5"/>
+
+    <!-- EE→Cam 相対（必要に応じて調整） -->
+    <!-- ここではコード内デフォルトを利用。外から与えるなら下記を解放 -->
+    <!--
+    <param name="t_ec_x" value="0.0"/>
+    <param name="t_ec_y" value="0.0"/>
+    <param name="t_ec_z" value="0.20"/>
+    <param name="rpy_ec_r" value="0.0"/>
+    <param name="rpy_ec_p" value="0.0"/>
+    <param name="rpy_ec_y" value="0.0"/>
+    -->
+  </node>
+</launch>

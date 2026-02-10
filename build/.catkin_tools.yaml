@@ -1,0 +1,6 @@
+devel_space: /home/daigo/catkin_ws/devel
+install: false
+install_space: /home/daigo/catkin_ws/install
+profile: default
+source_space: /home/daigo/catkin_ws/src
+workspace: /home/daigo/catkin_ws

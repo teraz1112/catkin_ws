@@ -1,0 +1,9 @@
+<launch>
+  <!-- MoveItコマンダーノード -->
+  <node name="arm_moveit_commander_control_node"
+        pkg="torobo_demo"
+        type="arm_moveit_camera.py"
+        ns="torobo"
+        output="screen" />
+
+</launch>

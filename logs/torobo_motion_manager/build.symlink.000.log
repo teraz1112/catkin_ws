@@ -1,0 +1,5 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/torobo_motion_manager/torobo_motion_manager_node
+Symlinking /home/daigo/catkin_ws/devel/lib/python2.7/dist-packages/torobo_motion_manager/__init__.py
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_motion_manager.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_motion_manager/cmake/torobo_motion_managerConfig.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_motion_manager/cmake/torobo_motion_managerConfig-version.cmake

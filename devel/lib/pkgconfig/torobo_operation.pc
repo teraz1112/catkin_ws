@@ -1,0 +1,1 @@
+/home/daigo/catkin_ws/devel/.private/torobo_operation/lib/pkgconfig/torobo_operation.pc

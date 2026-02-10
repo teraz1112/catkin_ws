@@ -1,0 +1,1 @@
+/home/daigo/catkin_ws/devel/.private/torobo_dynamics/lib/pkgconfig/torobo_dynamics.pc

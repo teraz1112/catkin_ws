@@ -1,0 +1,7 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/libgazebo_grasp_fix.so
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/gazebo_grasp_plugin.pc
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_gazebo.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gazebo/cmake/torobo_gazeboConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gazebo/cmake/torobo_gazeboConfig.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/gazebo_grasp_plugin/cmake/gazebo_grasp_pluginConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/gazebo_grasp_plugin/cmake/gazebo_grasp_pluginConfig.cmake

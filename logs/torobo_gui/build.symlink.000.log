@@ -1,0 +1,4 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/python2.7/dist-packages/torobo_gui/__init__.py
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_gui.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gui/cmake/torobo_guiConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gui/cmake/torobo_guiConfig.cmake

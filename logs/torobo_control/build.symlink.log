@@ -1,0 +1,5 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/libtorobo_control.so
+Symlinking /home/daigo/catkin_ws/devel/lib/python2.7/dist-packages/torobo_control/__init__.py
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_control.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_control/cmake/torobo_controlConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_control/cmake/torobo_controlConfig.cmake

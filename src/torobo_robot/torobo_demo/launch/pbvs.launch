@@ -1,0 +1,9 @@
+<launch>
+  <!-- MoveItコマンダーノード -->
+  <node name="pbvs_node"
+        pkg="torobo_demo"
+        type="pbvs.py"
+        ns="torobo"
+        output="screen" />
+
+</launch>

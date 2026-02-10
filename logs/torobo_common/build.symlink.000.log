@@ -1,0 +1,5 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/libtorobo_common.so
+Symlinking /home/daigo/catkin_ws/devel/lib/python2.7/dist-packages/torobo_common/__init__.py
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_common.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_common/cmake/torobo_commonConfig.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_common/cmake/torobo_commonConfig-version.cmake

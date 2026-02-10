@@ -1,0 +1,4 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/torobo_operation/torobo_operation_node
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_operation.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_operation/cmake/torobo_operationConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_operation/cmake/torobo_operationConfig.cmake

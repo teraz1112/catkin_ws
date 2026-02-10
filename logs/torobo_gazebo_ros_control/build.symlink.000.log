@@ -1,0 +1,5 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/libtorobo_gazebo_ros_control.so
+Symlinking /home/daigo/catkin_ws/devel/lib/libdefault_robot_hw_sim.so
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_gazebo_ros_control.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gazebo_ros_control/cmake/torobo_gazebo_ros_controlConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_gazebo_ros_control/cmake/torobo_gazebo_ros_controlConfig.cmake

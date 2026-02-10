@@ -1,0 +1,11 @@
+[35m[1mScanning dependencies of target torobo_driver[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/torobo_driver_node.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/ToroboDriver.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/JointStatePublisher.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/JointTrajectoryControllerStatePublisher.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/ToroboControllerBase.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/ToroboJointController.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/ToroboGripperController.cpp.o[0m
+[ 88%] [32mBuilding CXX object CMakeFiles/torobo_driver.dir/src/ToroboJointStatePublisher.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/daigo/catkin_ws/devel/.private/torobo_driver/lib/libtorobo_driver.so[0m
+[100%] Built target torobo_driver

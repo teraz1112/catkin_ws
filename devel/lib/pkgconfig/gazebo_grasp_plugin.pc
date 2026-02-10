@@ -1,0 +1,1 @@
+/home/daigo/catkin_ws/devel/.private/torobo_gazebo/lib/pkgconfig/gazebo_grasp_plugin.pc

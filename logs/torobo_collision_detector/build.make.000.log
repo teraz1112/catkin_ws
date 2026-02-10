@@ -1,0 +1,5 @@
+[35m[1mScanning dependencies of target torobo_collision_detector[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/torobo_collision_detector.dir/src/ToroboCollisionDetector.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/torobo_collision_detector.dir/src/torobo_collision_detector_node.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/daigo/catkin_ws/devel/.private/torobo_collision_detector/lib/libtorobo_collision_detector.so[0m
+[100%] Built target torobo_collision_detector

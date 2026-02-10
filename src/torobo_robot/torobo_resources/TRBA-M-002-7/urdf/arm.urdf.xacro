@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+<robot name="torobo" xmlns:xacro="http://ros.org/wiki/xacro">
+  <!-- =============== Constants =============== -->
+  <xacro:property name="M_PI" value="3.1415926535897931"/>
+  <xacro:property name="COL_K" value="1.2"/>
+  <!-- =============== Link & Joint =============== -->
+  <joint name="arm/root" type="fixed">
+    <origin xyz="0 0 0"/>
+    <parent link="base"/>
+    <child link="arm/link_0"/>
+  </joint>
+
+  <link name="arm/link_0">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link0.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+      <origin xyz="0 0 0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link0.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+      <origin xyz="0 0 0"/>
+    </collision>
+    <inertial>
+      <origin xyz="-0.001 0.000 0.039"/>
+      <mass value="1.926457"/>
+      <inertia
+        ixx="3.671447e-3" ixy="1.067700e-6" ixz="-2.856490e-5"
+        iyy="3.759093e-3" iyz="6.048000e-7" izz="4.744196e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_1" type="revolute">
+    <parent link="arm/link_0"/>
+    <child link="arm/link_1"/>
+    <origin xyz="0 0 0.200" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-165*M_PI/180}" upper="${165*M_PI/180}" effort="70" velocity="${120*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_1">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link1.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link1.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000 0.005 -0.054"/>
+      <mass value="3.014460"/>
+      <inertia
+        ixx="1.339010e-2" ixy="2.215000e-7" ixz="1.508700e-6"
+        iyy="1.337422e-2" iyz="-6.129441e-4" izz="3.585948e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_2" type="revolute">
+    <parent link="arm/link_1"/>
+    <child link="arm/link_2"/>
+    <origin xyz="0 0 0" rpy="${-90*M_PI/180} 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-110*M_PI/180}" upper="${110*M_PI/180}" effort="70" velocity="${120*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_2">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link2.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link2.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000 -0.046 -0.019"/>
+      <mass value="1.661000"/>
+      <inertia
+        ixx="6.013499e-3" ixy="-1.198000e-7" ixz="1.828000e-7"
+        iyy="2.554653e-3" iyz="1.247007e-3" izz="6.188045e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_3" type="revolute">
+    <parent link="arm/link_2"/>
+    <child link="arm/link_3"/>
+    <origin xyz="0 -0.250 0" rpy="${90*M_PI/180} 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-165*M_PI/180}" upper="${165*M_PI/180}" effort="35" velocity="${130*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_3">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link3.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link3.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000 0.003 -0.055"/>
+      <mass value="2.397155"/>
+      <inertia
+        ixx="1.012938e-2" ixy="-1.278000e-7" ixz="-5.601000e-7"
+        iyy="1.008321e-2" iyz="-2.902437e-4" izz="2.307708e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_4" type="revolute">
+    <parent link="arm/link_3"/>
+    <child link="arm/link_4"/>
+    <origin xyz="0 0 0" rpy="${-90*M_PI/180} 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-120*M_PI/180}" upper="${120*M_PI/180}" effort="35" velocity="${130*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_4">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link4.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link4.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000 -0.080 -0.010"/>
+      <mass value="1.723646"/>
+      <inertia
+        ixx="7.038796e-3" ixy="4.914000e-7" ixz="6.420000e-8"
+        iyy="1.880404e-3" iyz="1.293988e-3" izz="7.029651e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_5" type="revolute">
+    <parent link="arm/link_4"/>
+    <child link="arm/link_5"/>
+    <origin xyz="0 -0.250 0" rpy="${90*M_PI/180} 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-150*M_PI/180}" upper="${195*M_PI/180}" effort="15" velocity="${200*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_5">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link5.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link5.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000 -0.022 -0.046"/>
+      <mass value="0.569711"/>
+      <inertia
+        ixx="1.432552e-3" ixy="2.904400e-6" ixz="-4.724700e-6"
+        iyy="1.235405e-3" iyz="4.398849e-4" izz="6.630521e-4"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_6" type="revolute">
+    <parent link="arm/link_5"/>
+    <child link="arm/link_6"/>
+    <origin xyz="0 0 0" rpy="${-90*M_PI/180} 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-105*M_PI/180}" upper="${90*M_PI/180}" effort="15" velocity="${160*M_PI/180}"/>
+  </joint>
+
+  <link name="arm/link_6">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link6.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link6.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.001 -0.050 -0.001"/>
+      <mass value="2.086543"/>
+      <inertia
+        ixx="6.796786e-3" ixy="-6.098960e-5" ixz="-9.590000e-8"
+        iyy="2.065328e-3" iyz="6.128890e-5" izz="6.796650e-3"/>
+    </inertial>
+  </link>
+
+  <joint name="arm/joint_7" type="revolute">
+    <parent link="arm/link_6"/>
+    <child link="arm/link_7"/>
+    <origin xyz="0.063 -0.100 0" rpy="${90*M_PI/180} 0 ${90*M_PI/180}"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="${-170*M_PI/180}" upper="${170*M_PI/180}" effort="15" velocity="${200*M_PI/180}"/>
+  </joint>
+  
+  <link name="arm/link_7">
+    <visual>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link7.dae" scale="0.01 0.01 0.01"/>
+      </geometry>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://torobo_resources/TRBA-M-002-7/meshes/link7.dae" scale="${0.01*COL_K} ${0.01*COL_K} ${0.01*COL_K}"/>
+      </geometry>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </collision>
+    <inertial>
+      <origin xyz="-0.001 0.000 -0.018"/>
+      <mass value="0.269758"/>
+      <inertia
+        ixx="1.501149e-4" ixy="-5.190000e-8" ixz="6.478000e-7"
+        iyy="1.521761e-4" iyz="-1.320000e-8" izz="2.083653e-4"/>
+    </inertial>
+  </link>
+  
+  <!-- =============== Transmission =============== -->
+  <simple_transmission name="arm/joint_1" reduction="1"/>
+  <simple_transmission name="arm/joint_2" reduction="1"/>
+  <simple_transmission name="arm/joint_3" reduction="1"/>
+  <simple_transmission name="arm/joint_4" reduction="1"/>
+  <simple_transmission name="arm/joint_5" reduction="1"/>
+  <simple_transmission name="arm/joint_6" reduction="1"/>
+  <simple_transmission name="arm/joint_7" reduction="1"/>
+
+</robot>

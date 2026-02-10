@@ -1,0 +1,1 @@
+/home/daigo/catkin_ws/devel/.private/torobo_gazebo/share/gazebo_grasp_plugin/cmake/gazebo_grasp_pluginConfig-version.cmake

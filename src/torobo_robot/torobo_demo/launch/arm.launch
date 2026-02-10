@@ -1,0 +1,21 @@
+<launch>
+  <!-- MoveItコマンダーノード -->
+  <node name="toroboarm_moveit_commander_control_node"
+        pkg="torobo_demo"
+        type="arm_moveit_commander.py"
+	ns="torobo"
+        output="screen" />
+
+  <!-- 外部カメラ映像を表示するノード -->
+  <node name="external_camera_viewer"
+        pkg="torobo_demo"
+        type="camera_viewer.py"
+	ns="torobo"
+        output="screen" />
+  
+  <node name="usb_camera_publisher"
+        pkg="torobo_demo"
+        type="camera_publisher.py"
+	ns="torobo"
+        output="screen" />
+</launch>

@@ -1,0 +1,25 @@
+<launch>
+  <!-- MoveItコマンダーノード -->
+  <node name="toroboarm_moveit_commander_control_node"
+        pkg="torobo_demo"
+        type="arm_moveit_commander.py"
+        ns="torobo"
+        output="screen" />
+
+  <!-- ランダムデルタ発行ノード -->
+  <node pkg="torobo_demo" type="random_delta_publisher.py" name="random_delta_publisher" output="screen">
+    <param name="dx_min"   value="-0.005"/>
+    <param name="dx_max"   value=" 0.005"/>
+    <param name="dy_min"   value="-0.005"/>
+    <param name="dy_max"   value=" 0.005"/>
+    <param name="dz_min"   value="-0.005"/>
+    <param name="dz_max"   value=" 0.005"/>
+    <param name="droll_min"  value=" -0.05"/>
+    <param name="droll_max"  value=" 0.05"/>
+    <param name="dpitch_min" value=" -0.05"/>
+    <param name="dpitch_max" value=" 0.05"/>
+    <param name="dyaw_min"   value=" -0.05"/>
+    <param name="dyaw_max"   value=" 0.05"/>
+  </node>
+
+</launch>

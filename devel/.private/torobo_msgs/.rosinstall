@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/daigo/catkin_ws/devel/.private/torobo_msgs/setup.sh

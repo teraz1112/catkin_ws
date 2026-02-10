@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/daigo/catkin_ws/src/torobo_robot/torobo_common/include/torobo_common/SrdfParser.h
+string
+-
+vector
+-
+map
+-
+
+/home/daigo/catkin_ws/src/torobo_robot/torobo_common/include/torobo_common/YamlParser.h
+string
+-
+map
+-
+vector
+-
+
+/home/daigo/catkin_ws/src/torobo_robot/torobo_common/src/SrdfParser.cpp
+iostream
+-
+torobo_common/SrdfParser.h
+-
+tinyxml2.h
+-
+
+/home/daigo/catkin_ws/src/torobo_robot/torobo_common/src/YamlParser.cpp
+iostream
+-
+torobo_common/YamlParser.h
+-
+yaml-cpp/yaml.h
+-
+

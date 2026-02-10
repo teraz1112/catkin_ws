@@ -1,0 +1,5 @@
+[35m[1mScanning dependencies of target torobo_common[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/torobo_common.dir/src/SrdfParser.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/torobo_common.dir/src/YamlParser.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/daigo/catkin_ws/devel/.private/torobo_common/lib/libtorobo_common.so[0m
+[100%] Built target torobo_common

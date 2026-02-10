@@ -1,0 +1,5 @@
+<launch>
+
+  <node name="sample_node" pkg="torobo_demo" type="sample.py" ns="torobo" output="screen"/>
+
+</launch>

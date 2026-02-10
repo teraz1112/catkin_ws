@@ -1,0 +1,8 @@
+[35m[1mScanning dependencies of target torobo_dynamics[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/torobo_dynamics.dir/src/ToroboDynamics.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/torobo_dynamics.dir/src/torobo_dynamics_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/torobo_dynamics.dir/src/ToroboRbdlModel.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/torobo_dynamics.dir/src/ToroboState.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/torobo_dynamics.dir/src/JointState.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/daigo/catkin_ws/devel/.private/torobo_dynamics/lib/libtorobo_dynamics.so[0m
+[100%] Built target torobo_dynamics

@@ -1,0 +1,5 @@
+Symlinking /home/daigo/catkin_ws/devel/lib/libtorobo_driver.so
+Symlinking /home/daigo/catkin_ws/devel/lib/python2.7/dist-packages/torobo_driver/__init__.py
+Symlinking /home/daigo/catkin_ws/devel/lib/pkgconfig/torobo_driver.pc
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_driver/cmake/torobo_driverConfig-version.cmake
+Symlinking /home/daigo/catkin_ws/devel/share/torobo_driver/cmake/torobo_driverConfig.cmake

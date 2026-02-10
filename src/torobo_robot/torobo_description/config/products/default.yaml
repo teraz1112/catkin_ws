@@ -1,0 +1,7 @@
+model: arm
+arm: TRBA-M-002-7
+gripper: ""
+humanoid: ""
+left_gripper: ""
+right_gripper: ""
+base: TRBB-A-C-001
